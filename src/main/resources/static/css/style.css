@@ -1,0 +1,10 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f6f8fa;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center}
+.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.08);max-width:700px;margin:20px auto}
+input,textarea,select{display:block;width:100%;padding:10px;margin:8px 0;border:1px solid #ddd;border-radius:4px}
+button{padding:10px 16px;border:none;border-radius:6px;background:#2b7cff;color:#fff}
+nav a{margin:0 8px}
+.err{color:#b00020}
+.msg{color:green}
+.lists{display:flex;gap:20px}
+.lists > div{flex:1}

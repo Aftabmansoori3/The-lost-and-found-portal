@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Post Item - Lost & Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Post Lost/Found Item</h2>
+    <form method="post" action="/post">
+      <input name="title" placeholder="Title" required>
+      <select name="category">
+        <option value="LOST">LOST</option>
+        <option value="FOUND">FOUND</option>
+      </select>
+      <input name="location" placeholder="Location (eg: Block A, Canteen)">
+      <input name="contact" placeholder="Contact (email/phone)" required>
+      <textarea name="description" placeholder="Description"></textarea>
+      <button type="submit">Post</button>
+    </form>
+  </div>
+</body>
+</html>

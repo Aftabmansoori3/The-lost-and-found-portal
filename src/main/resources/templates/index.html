@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Lost & Found - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Lost & Found</h1>
+    <nav>
+      <a href="/home">Home</a> | <a href="/post">Post Item</a> | <a href="/search">Search</a> | <a href="/logout">Logout</a>
+    </nav>
+  </header>
+
+  <section class="lists">
+    <div>
+      <h3>Latest Lost</h3>
+      <ul>
+        <th:block th:each="it : ${lostList}">
+          <li><a th:href="@{'/item/' + ${it.id}}" th:text="${it.title}"></a> — <span th:text="${it.location}"></span></li>
+        </th:block>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Latest Found</h3>
+      <ul>
+        <th:block th:each="it : ${foundList}">
+          <li><a th:href="@{'/item/' + ${it.id}}" th:text="${it.title}"></a> — <span th:text="${it.location}"></span></li>
+        </th:block>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>

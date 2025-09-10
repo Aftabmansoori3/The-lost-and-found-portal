@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Search - Lost & Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Search Items</h2>
+    <form method="get" action="/search">
+      <input name="q" value="[[${query}]]" placeholder="Search by title">
+      <button type="submit">Search</button>
+    </form>
+
+    <ul>
+      <th:block th:each="it : ${results}">
+        <li><a th:href="@{'/item/' + ${it.id}}" th:text="${it.title}"></a> — <span th:text="${it.location}"></span></li>
+      </th:block>
+    </ul>
+  </div>
+</body>
+</html>

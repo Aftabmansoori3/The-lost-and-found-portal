@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Login - Lost & Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Login</h2>
+    <form method="post" action="/doLogin">
+      <input name="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p><a href="/register">Register</a></p>
+    <p class="err">[[${error}]]</p>
+    <p class="msg">[[${msg}]]</p>
+  </div>
+</body>
+</html>
